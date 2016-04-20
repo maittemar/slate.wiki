@@ -1,4 +1,4 @@
-### Getting Started
+### Getting Started Prueba
 
 If you're starting out with Slate, you'll probably want to read these articles:
 
@@ -7,7 +7,7 @@ If you're starting out with Slate, you'll probably want to read these articles:
 * [Publishing with Slate](wiki/Deploying-Slate) — Either to Github Pages, or your own server.
 * [Github Pages Custom Domain Names with Slate](wiki/Deploying-Slate#custom-domains-with-github)
 
-### The Table of Contents
+### The Table of Contents Prueba
 
 * [Changing the Logo](wiki/Changing-the-Logo)
 * [Deeper Nesting](wiki/Deeper-Nesting)
